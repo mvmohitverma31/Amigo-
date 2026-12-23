@@ -2,6 +2,28 @@
 
 Amigo is an offline-first adaptive scheduler for people whose plans need to reflect reality. It combines constraint-aware planning, execution tracking, and behavioral analysis to improve future schedules without pretending to know more than the available data supports.
 
+
+## Screenshots
+
+### Dashboard
+
+Daily overview of progress, current activity, and the scheduled plan.
+
+![Amigo dashboard](docs/screenshots/dashboard.png)
+
+### Calendar
+
+The day timeline lays out scheduled tasks and fixed commitments.
+
+![Amigo calendar](docs/screenshots/calendar.png)
+
+### Analytics
+
+Execution metrics appear after at least three task completions. This capture shows the honest cold-start state.
+
+![Amigo analytics](docs/screenshots/analytics.png)
+
+
 ## Project Status
 
 | Area | Status | Implementation |
@@ -37,7 +59,7 @@ npm install
 npm run dev
 ```
 
-The Vite server prints the local URL, normally `http://localhost:5173` or the next available port.
+The Vite server prints the local URL, normally `http://localhost:3000`.
 
 ### Verification commands
 
